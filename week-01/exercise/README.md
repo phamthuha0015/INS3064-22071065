@@ -36,4 +36,4 @@ Practice PHP output, variables, loops and conditions in three small pages.
 
 ## Demo video
 
-<YouTube URL>
+<https://youtu.be/8AYIg3AfvKY>
