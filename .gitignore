@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+.vscode/
+vendor/
+node_modules/
+*.mp4
+*.mkv
+*.mov
+*.zip
+*.rar
+*.log
+.env
